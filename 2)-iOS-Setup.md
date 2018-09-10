@@ -70,4 +70,4 @@ Key	Value
 
 p.s: Your application does not need to request Bluetooth, Camera, or Photo Library permissions to use Reader SDK. The usage descriptions are required due to the way Reader SDK is built.
 
-That should get you going, but if you need more info [click here](https://docs.connect.squareup.com/payments/readersdk/setup-android#prerequisites)
+That should get you going, but if you need more info [click here](https://docs.connect.squareup.com/payments/readersdk/setup-ios)
