@@ -98,4 +98,5 @@ Also if you've added Multidex, make sure to also add the following method in tha
     }
 ```
 
-More info [here](https://docs.connect.squareup.com/payments/readersdk/setup-android#prerequisites)
+
+## More info [here](https://docs.connect.squareup.com/payments/readersdk/setup-android#prerequisites)
