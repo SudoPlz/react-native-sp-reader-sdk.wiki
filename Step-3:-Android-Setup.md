@@ -11,7 +11,7 @@ To build with Reader SDK, the following must be true:
 
 
 ## 1) Credentials inside `gradle.properties`
-Make sure you retrieved Square credentials (The ones we created on the initial setup wiki [page](https://github.com/SudoPlz/react-native-sp-reader-sdk/wiki/Step-1:--Initial-Setup)
+Make sure you retrieved Square credentials (The ones we created on the initial setup wiki [page](https://github.com/SudoPlz/react-native-sp-reader-sdk/wiki/Step-1:--Initial-Setup) )
 
 If you've worked on Android projects in the past, you probably know that there's a `gradle.properties` file on `~/.gradle/gradle.properties` if you're on OSX (probably also on Linux) and `C:\Users\username\.gradle\gradle.properties` if you're on Windows.
 
