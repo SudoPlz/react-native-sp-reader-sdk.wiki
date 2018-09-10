@@ -1,5 +1,10 @@
 # iOS Setup
 
+## Prerequisites:
+* You are using Xcode 9.1+
+* You are using an iOS Base SDK of 11.1 or newer.
+* The deployment target for your app is iOS 11.0 or newer.
+
 ## 1) Download and configure the latest version of `SquareReaderSDK.framework` in your project root. The framework is installed in the current directory:
 
 
@@ -65,3 +70,4 @@ Key	Value
 
 p.s: Your application does not need to request Bluetooth, Camera, or Photo Library permissions to use Reader SDK. The usage descriptions are required due to the way Reader SDK is built.
 
+That should get you going, but if you need more info [click here](https://docs.connect.squareup.com/payments/readersdk/setup-android#prerequisites)
