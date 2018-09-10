@@ -17,7 +17,7 @@
 * Open the **General** tab for your app target in Xcode.
 * Drag the newly downloaded `SquareReaderSDK.framework` into the **Embedded Binaries** section and click "Finish" in the modal that appears.
 
-Note that `SQUARE_READER_SDK_APPLICATION_ID` and `SQUARE_READER_SDK_REPOSITORY_PASSWORD` are the credentials you created in [step 1](https://github.com/SudoPlz/react-native-sp-reader-sdk/wiki/1)-Initial-Setup).
+Note that `SQUARE_READER_SDK_APPLICATION_ID` and `SQUARE_READER_SDK_REPOSITORY_PASSWORD` are the credentials you created in [step 1](https://github.com/SudoPlz/react-native-sp-reader-sdk/wiki/1)-Initial-Setup#step-2-request-reader-sdk-credentials).
 
 ## 3) Configure your iOS project for Reader SDK:
 
